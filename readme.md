@@ -78,9 +78,6 @@ Inside your `DSA-Project` folder:
 ├── main.py                # Demo / main program
 └── README.md              # Project explanation
 ```
-
-*(Optional: If you created `test_airlineroutes.py`, you can remove it.)*
-
 ---
 
 ## How to Run in VS Code
